@@ -1,2 +1,4 @@
-# A] Applied context hashing logic 
-# B] Used Shimmer UI 
+ A] Applied Context Hashing Logic 
+ B] Used Shimmer UI 
+ C] Implemented MFE architecture
+ D] Implementied Modularity
