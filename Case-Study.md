@@ -17,7 +17,7 @@ Accessibility – Since the site is to be accessed by all the fans of racing –
 
 Degrade gracefully – there is a clear need to support browsers like IE7. The site needs to degrade gracefully on those browsers.
 
-Scalability and Extensibility – The solution should be scalable to support ever increasing user base and extensible to support additions of modules later and be able to scale up to support commerce/marketing integration for future requirements.https://github.com/ajaynarang/abc-racing-platform/wiki/_new
+Scalability and Extensibility – The solution should be scalable to support ever increasing user base and extensible to support additions of modules later and be able to scale up to support commerce/marketing integration for future requirements.
 
 Analytics – The Company wants to track users and their interactions on the site and thus enable analytics, which provides them with all relevant information to optimize the experience across all channels.
 
